@@ -39,3 +39,6 @@ TDC_Three_Group_Results/
 *.tmp
 *.temp
 ~$*
+
+# Results from run_tdc.py --input
+TDC_Results_*/

@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article in preferred-citation."
+type: software
+title: "Transitive DIF Clustering (TDC)"
+version: 0.1.1
+date-released: 2026-12-10
+doi: 10.5281/zenodo.22282501
+license: GPL-3.0-or-later
+repository-code: "https://github.com/yalequan/TDC"
+abstract: >-
+  Transitive DIF Clustering (TDC) uses estimated probabilities of differential
+  item functioning between every pair of groups to cluster groups, item by
+  item, into partial-invariance blocks, and writes the matching equality
+  constraints for multiple-group IRT models in mirt (R) and Stan.
+keywords:
+  - differential item functioning
+  - measurement invariance
+  - item response theory
+  - multiple-group IRT
+  - graph theory
+authors:
+  - family-names: Quan
+    given-names: Yale
+    orcid: "https://orcid.org/0000-0002-8582-7749"
+    affiliation: "University of Southern Mississippi"
+  - family-names: Wang
+    given-names: Chun
+    orcid: "https://orcid.org/0000-0003-2695-9781"
+    affiliation: "University of Washington"
+preferred-citation:
+  type: article
+  title: "Transitive differential item functioning clustering: A graph-theoretic approach to identifying many-group partial measurement invariance"
+  authors:
+    - family-names: Quan
+      given-names: Yale
+      orcid: "https://orcid.org/0000-0002-8582-7749"
+    - family-names: Wang
+      given-names: Chun
+      orcid: "https://orcid.org/0000-0003-2695-9781"
+  journal: "Psychological Methods"
+  year: 2026
+  status: advance-online
+  doi: 10.1037/met0000873
