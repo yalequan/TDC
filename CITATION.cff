@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, please cite the article in preferred-citation."
 type: software
 title: "Transitive DIF Clustering (TDC)"
-version: 0.1.1
-date-released: 2026-12-10
+version: 0.1.2
+date-released: 2026-12-12
 doi: 10.5281/zenodo.22282501
 license: GPL-3.0-or-later
 repository-code: "https://github.com/yalequan/TDC"

@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.1.2 (2026-12)
+
+### Added
+
+- `examples/`: worked examples of fitting the TDC constraints, on the
+  quick-start replication (three groups, N = 250, 20% DIF, replication 1).
+  - `fit_mirt.R` fits `mirt::multipleGroup()` with the TDC syntax.
+  - `fit_rstan.R` fits the model in Stan (rstan) from the constraint matrices,
+    with the manuscript's priors and sampler settings.
+  - `tdc_partial_invariance.stan`, the Stan model (the same model as in the
+    difnet R package).
+  - The simulated responses, generating item parameters and true group means
+    for that replication, and its TDC output.
+- README section "Worked examples in mirt and Stan".
+
 ## 0.1.1 (2026-12)
 
 ### Fixed

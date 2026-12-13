@@ -42,3 +42,6 @@ TDC_Three_Group_Results/
 
 # Results from run_tdc.py --input
 TDC_Results_*/
+
+# Compiled Stan models written by rstan (auto_write)
+examples/*.rds
