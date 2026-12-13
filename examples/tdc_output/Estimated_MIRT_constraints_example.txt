@@ -1,0 +1,28 @@
+F = 1-10
+# Group specific constraints for item 1
+CONSTRAINB[1, 2, 3] = (1, a1)
+CONSTRAINB[1, 2, 3] = (1, d)
+# Group specific constraints for item 2
+CONSTRAINB[1, 2, 3] = (2, a1)
+CONSTRAINB[1, 2, 3] = (2, d)
+# Group specific constraints for item 3
+CONSTRAINB[1, 2, 3] = (3, a1)
+CONSTRAINB[1, 2, 3] = (3, d)
+# Group specific constraints for item 4
+CONSTRAINB[1, 2, 3] = (4, a1)
+CONSTRAINB[1, 2, 3] = (4, d)
+# Group specific constraints for item 6
+CONSTRAINB[1, 2, 3] = (6, a1)
+CONSTRAINB[1, 2, 3] = (6, d)
+# Group specific constraints for item 7
+CONSTRAINB[1, 2, 3] = (7, a1)
+CONSTRAINB[1, 2, 3] = (7, d)
+# Group specific constraints for item 8
+CONSTRAINB[1, 2, 3] = (8, a1)
+CONSTRAINB[1, 2, 3] = (8, d)
+# Group specific constraints for item 10
+CONSTRAINB[2, 3] = (10, a1)
+CONSTRAINB[1, 2, 3] = (10, d)
+# Latent scale: group 1 fixed at mean 0, variance 1; other group means free, variances fixed at 1
+FREE [2, 3] = (GROUP, MEAN_1)
+

@@ -1,0 +1,16 @@
+{
+  "base_filename": "example",
+  "n_items": 10,
+  "n_groups": 3,
+  "N_a_constraints": 8,
+  "N_b_constraints": 8,
+  "group_names": [
+    "Group1",
+    "Group2",
+    "Group3"
+  ],
+  "files_created": [
+    "Estimated_Stan_a_constraints_example.csv",
+    "Estimated_Stan_b_constraints_example.csv"
+  ]
+}

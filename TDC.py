@@ -40,7 +40,7 @@ Contents
     6. Running TDC: TDC() for one file, TDC_simulation_study() for the manuscript
 """
 
-__version__ = "0.1.1"
+__version__ = "0.1.2"
 
 import json
 import os

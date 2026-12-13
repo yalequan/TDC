@@ -25,9 +25,11 @@ TDC is described in:
 > measurement invariance. *Psychological Methods*. Advance online publication.
 > https://doi.org/10.1037/met0000873
 
-## What's new in version 0.1.1
+## What's new
 
-- **v0.1.1** fixes en error where TDC could produce mirt constraints that were 
+- **v0.1.2** adds worked examples of fitting the TDC constraints in mirt and
+  in Stan (rstan); see [examples/](examples/README.md).
+- **v0.1.1** fixes an error where TDC could produce mirt constraints that were 
   unidentifiable. If a group's mean cannot be identified from the intercept 
   constraints, it issues a warning and adds a `# WARNING` line to the 
   syntax file.
@@ -270,6 +272,24 @@ also pass an `invariance` argument. The group numbers in the syntax
 factor exactly: mirt silently ignores names it does not recognise, so code the
 groups as 1, 2, ..., S.
 
+### Worked examples in mirt and Stan
+
+The [examples/](examples/README.md) folder fits the model on the quick-start
+replication (three groups, N = 250, 20% DIF), with its simulated responses and
+generating parameters included:
+
+- `examples/fit_mirt.R` fits `multipleGroup()` with the TDC syntax and reports
+  the item parameters by group, the group means, person scores and recovery of
+  the generating values;
+- `examples/fit_rstan.R` fits the same model in Stan from the two constraint
+  matrices, with the manuscript's priors and sampler settings, and reports
+  convergence, posterior means and recovery.
+
+```bash
+Rscript examples/fit_mirt.R
+Rscript examples/fit_rstan.R
+```
+
 ## Reproducing the manuscript
 
 The manuscript's TDC results come from the InterDIFNet classification
@@ -321,6 +341,7 @@ Optimal_Thresholds_Ten.csv                        manuscript thresholds, ten gro
 Optimal_Thresholds_Three.csv                      manuscript thresholds, three groups
 InterDIFNet_Ten_Group_Simulation_Study_Results/   classification probabilities, ten groups
 InterDIFNet_Three_Group_Simulation_Study_Results/ classification probabilities, three groups
+examples/                                         fitting the constraints in mirt and Stan
 CHANGELOG.md, CITATION.cff, LICENSE
 ```
 
@@ -343,7 +364,7 @@ If you use TDC, please cite the article:
 To cite the software, use the Zenodo DOI, which always resolves to the latest
 version:
 
-> Quan, Y., & Wang, C. (2026). *Transitive DIF Clustering (TDC)* (Version 0.1.1)
+> Quan, Y., & Wang, C. (2026). *Transitive DIF Clustering (TDC)* (Version 0.1.2)
 > [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.22282501
 
 ```bibtex
@@ -360,7 +381,7 @@ version:
 @software{quan2026tdcsoftware,
   author    = {Quan, Yale and Wang, Chun},
   title     = {Transitive {DIF} Clustering ({TDC})},
-  version   = {0.1.1},
+  version   = {0.1.2},
   year      = {2026},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.22282501},
